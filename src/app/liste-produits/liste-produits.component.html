@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-layout-mode="detached" data-topbar-color="dark" data-sidenav-user="true">
+
+    
+
+
+    <body>
+        <div id="wrapper">
+
+            <app-menu></app-menu>
+          
+
+            <div class="content-page">
+
+                
+                <app-header></app-header>
+                
+
+                <div class="content">
+
+                    <div class="container-fluid">
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="page-title-box">
+                                  
+                                    <h4 class="page-title">Liste Des Produits</h4>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <br>
+
+                        <div>
+                            <a href="ajouterproduit" class="btn btn-primary">Ajouter</a>
+                        </div>        
+                  <br>
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-body">
+                                       
+
+                                        <table id="state-saving-datatable" class="table activate-select dt-responsive nowrap w-100">
+                                            <thead>
+                                                <tr>
+                                                    <th>Id</th>
+                                                    <th>Nom</th>
+                                                    <th>Image</th>
+                                                   
+                                                    <th>Prix (DT)</th>
+                                                    <th>Quantité</th>
+                                                   
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+                                                <tr *ngFor="let produit of listProduit">
+                                                    <td>{{produit.id}}</td>
+                                                    <td>{{produit.nom}}</td>
+                                                    <td><img [src]="produit.image" style="width:170px;height:150px;"></td>
+                                                    <td>{{produit.prix}}</td>
+                                                    <td>{{produit.quantite}}</td>
+
+                                                    <td>
+                                                        <button type="submit" (click)="deleteProduit(produit)" class="btn btn-danger">Supprimer </button></td>
+                                                 
+                                      
+                                                 </tbody>
+                                        </table>
+
+                                    </div> 
+                                </div> 
+                            </div>
+                        </div>
+                       
+
+                    </div>
+
+                </div>
+
+             <app-footer></app-footer>
+            </div>
+        </div>
+       
+    
+    </body>
+
+</html>
+

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-layout-mode="detached" data-topbar-color="dark" data-sidenav-user="true">
+
+    <body>
+
+        <div id="wrapper">
+            <app-menu></app-menu>
+          
+            <div class="content-page">
+                <app-header></app-header>
+                <div class="content">
+                    <div class="container-fluid">
+
+
+<br>      
+          <br>
+
+
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-body">
+                                   
+                                    <h4 class="page-title">Liste Des Commandes</h4>
+                                
+                                    
+
+                                        <table id="state-saving-datatable" class="table activate-select dt-responsive nowrap w-100">
+                                            <thead>
+                                                <tr>
+                                                    <th>Id</th>
+                                                    <th>Nom Client</th>
+                                                    <th>Nom Produit</th>
+                                                    <th>Prix (dt)</th>
+                                                    <th>Adresse</th>
+                                                    
+                                                   
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+                                                <tr *ngFor="let reservation of listReservation"> 
+                                                    <td>{{reservation.id}}</td>
+                                                    <td>{{reservation?.client?.nom}} {{reservation?.client?.prenom}}</td>
+                                                    <td>{{reservation?.produit?.nom}}</td>
+                                                    <td>{{reservation?.produit?.prix}}</td>
+                                                    <td>{{reservation?.client?.email}}</td>
+                                                </tr>
+                                            </tbody> 
+                                            
+                                        </table>
+
+                                    </div> 
+                                </div> 
+                            </div>
+                        </div>
+                       
+
+                    </div>
+
+                </div>
+
+                <app-footer></app-footer>
+               
+
+            </div>
+
+        </div>
+       
+     
+
+    </body>
+
+
+</html>
+

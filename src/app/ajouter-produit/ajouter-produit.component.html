@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr" data-layout-mode="detached" data-topbar-color="dark" data-sidenav-user="true">
+    <body>
+        <div id="wrapper">
+
+          <app-menu></app-menu>
+            <div class="content-page">
+               <app-header></app-header>
+                <div class="content">
+                    <div class="container-fluid">
+
+
+                                        
+
+                                        <div class="row">
+                                            <div class="col-12">
+                                              <div class="card">
+                                                <div class="card-body">
+                                                  <h4 class="header-title">Ajouter Produit</h4>
+                                          
+                                                  <div class="row">
+                                                    <div class="col-lg-12">
+                                                        <form (ngSubmit)="addProduit()" [formGroup]="ProduitForm">
+                                                            <div class="mb-3">
+                                                              <label for="simpleinput" class="form-label">Nom <style></style></label>
+                                                              <input type="text" id="simpleinput" class="form-control" placeholder="Entrer  nom  produit" required formControlName="nom">
+                                                            </div>
+                                                          
+                                                            <div class="mb-3">
+                                                                <label for="example-email" class="form-label">Image</label>
+                                                                <input type="file" id="example-email" class="form-control"  (change)="onSelectFile($event)" accept="image/*" placeholder="Choisir une image" required formControlName="image">
+                                                              </div>
+                                                              
+                                                          
+                                                              <div class="mb-3">
+                                                                <label for="example-description" class="form-label">Description</label>
+                                                                <textarea id="example-description" class="form-control" placeholder="Décrivez votre demande ici" aria-describedby="descriptionHelp" required formControlName="description"></textarea>
+                                                                <div id="descriptionHelp" class="form-text">Veuillez fournir une description détaillée de votre demande.</div>
+                                                              </div>
+
+                                                              <div class="mb-3" aria-label="Champ de prix">
+                                                                <label for="example-password" class="form-label">Prix</label>
+                                                                <input type="simpleinput" id="example-password" class="form-control" placeholder="Donner le prix" Dt required formControlName="prix">
+                                                              </div>
+                                                              
+                                                              
+                                                        
+
+
+                                                              <div class="mb-3" aria-label="Champ de quantité">
+                                                                <label for="example-quantity" class="form-label">Quantité</label>
+                                                                <input type="simpleinput" id="example-quantity" class="form-control" placeholder="Entrez la quantité" required formControlName="quantite">
+                                                                <div class="form-text">Ce champ représente la quantité.</div>
+                                                              </div>
+                                                              
+                                                          
+                                                        
+                                                          
+                                                            <button type="submit" class="btn btn-primary">Ajouter</button>
+                                                          
+                                                        </form>
+                                                    </div> 
+                                          
+                                          
+                                                  </div>
+                                          
+                                                </div>
+                                              </div> 
+                                            </div>
+                                          </div>
+
+                                    </div> 
+                                    
+                <app-footer></app-footer>
+                                </div>
+                            </div>
+                        </div>
+                       
+                       
+                            
+        
+                            </body>
+                            
+
+
+
+</html>
+

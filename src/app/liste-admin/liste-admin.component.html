@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-layout-mode="detached" data-topbar-color="dark" data-sidenav-user="true">
+
+    <body>
+
+        <div id="wrapper">
+          <app-menu></app-menu>
+            <div class="content-page">
+                <app-header></app-header>
+                <div class="content">
+                    <div class="container-fluid">
+
+
+<br>
+
+                <div>
+                    <a *ngIf="role=='SuperAdmin'" href="" class="btn btn-primary">Ajouter </a>
+                </div>        
+          <br>
+
+
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-body">
+                                   
+                                    <h4 class="page-title">Liste Des Administrateurs</h4>
+                                
+                                    
+
+                                    <table id="state-saving-datatable" class="table activate-select dt-responsive nowrap w-100">
+                                            <thead>
+                                                <tr>
+                                                    <th>Id</th>
+                                                    <th>Nom</th>
+                                                    <th>Prénom</th>
+                                                    <th>Email</th>
+                                                    <th>Role</th>
+                                                    <th  *ngIf="role=='SuperAdmin'">Action</th>
+                                                   
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+                                                <tr *ngFor="let admin of listAdmin"> 
+                                                    <td>{{admin.id}}</td>
+                                                    <td>{{admin.nom}}</td>
+                                                    <td>{{admin.prenom}}</td>
+                                                    <td>{{admin.email}}</td>
+                                                    <td>{{admin.role}}</td>
+                                                    <td *ngIf="role=='SuperAdmin'"><a href="/modifieradmin/{{admin.id}}" type="submit" class="btn btn-success">Modifier</a>
+                                                        <button type="submit" (click)="deleteadmin(admin)" class="btn btn-danger">Supprimer </button></td>
+                                                 
+                                      
+                                                 </tbody> 
+                                        </table>
+
+                                    </div> 
+                                </div> 
+                            </div>
+                        </div>
+                       
+
+                    </div>
+
+                </div>
+
+                <app-footer></app-footer>
+               
+
+            </div>
+
+        </div>
+       
+     
+
+    </body>
+
+
+</html>
+
